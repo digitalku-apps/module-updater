@@ -1,0 +1,12 @@
+{
+    "name": "updater",
+    "title": { "id": "Pembaruan", "en": "Updater", "ar": "التحديث" },
+    "description": {
+        "id": "Cek rilis baru dan perbarui aplikasi dari rilis bertanda tangan, dengan rollback otomatis",
+        "en": "Check for new releases and update the application from signed releases, with automatic rollback",
+        "ar": "التحقق من الإصدارات الجديدة وتحديث التطبيق من إصدارات موقّعة مع التراجع التلقائي"
+    },
+    "version": "0.1.0",
+    "requires": { "core": "^0.1" },
+    "provider": "Digitalku\\Modules\\Updater\\UpdaterServiceProvider"
+}

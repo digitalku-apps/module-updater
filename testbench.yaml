@@ -1,0 +1,8 @@
+# Used by Larastan and `vendor/bin/testbench` to boot a Laravel app with this package.
+providers:
+  - Spatie\Permission\PermissionServiceProvider
+  - Livewire\LivewireServiceProvider
+  - BladeUI\Icons\BladeIconsServiceProvider
+  - MallardDuck\LucideIcons\BladeLucideIconsServiceProvider
+  - Digitalku\Core\CoreServiceProvider
+  - Digitalku\Modules\Updater\UpdaterServiceProvider
