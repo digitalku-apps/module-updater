@@ -35,4 +35,4 @@ Kunci publik dipasang di `config/dk-updater.php` milik app (`public_key`) atau `
 berjalan setelah admin mengonfirmasi lanjut tanpa backup database.
 
 ## Lisensi
-AGPL-3.0-only + syarat atribusi Pasal 7(b). Lihat `LICENSE`.
+AGPL-3.0-only. Lihat `LICENSE`.
